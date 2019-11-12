@@ -1,0 +1,1 @@
+ER of TestGuru app/Users/nikolajsavelev/Downloads/ER_test_guru.drawio.xml

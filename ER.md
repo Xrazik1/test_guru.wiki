@@ -1,1 +1,1 @@
-ER of TestGuru app/Users/nikolajsavelev/Downloads/ER_test_guru.drawio.xml
+ER of TestGuru ![ER](http://joxi.ru/RmzMqlgUY859dr)

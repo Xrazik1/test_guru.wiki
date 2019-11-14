@@ -1,1 +1,1 @@
-[ER](http://joxi.ru/KAxqzE5SZyewyr) of TestGuru
+[ER](http://joxi.ru/gmvNqGetqkjLLm) of TestGuru
